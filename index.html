@@ -128,18 +128,17 @@ const P=[
 {id:'t9',s:'samsuns s22',n:'iphone11',p:2590000,scr:6.3,bat:4600,cam:64,ram:12,st:[[128,0],[256,200000]],cols:[W,B,K],tag:'Шинэ'},
 {id:'g5x',s:'samsung ultra',n:'iphone13proMax',p:1890000,scr:6.7,bat:7000,cam:64,ram:8,st:[[128,0],[256,180000]],cols:[S,K]},
 {id:'g5',s:'Lg nova',n:'LG5',p:1190000,old:1390000,scr:6.6,bat:6000,cam:50,ram:8,st:[[128,0],[256,150000]],cols:[S,R,K]},
-{id:'h7',s:'iphone16',n:'iphone17 ',p:1690000,scr:6.5,bat:500₀,cam:1₀₈,ram:8,st:[[128,₀],[256,17₀₀₀₀]],cols:[G,W]},
+{id:'h7',s:'iphone16',n:'iphone17 ',p:1690000,scr:6.5,bat:500,cam:1,ram:8,st:[[128,0],[256,17]],cols:[G,W]},
 {id:'z3',s:'samsungs21',n:'samsung s24',p:1490000,scr:6.1,bat:6500,cam:48,ram:8,st:[[128,0],[256,160000]],cols:[K,R]},
-{id:'t8',s:'iphone11',n:'iphone8',p:1790000,old:2190000,scr:6.2,bat:4400,cam:50,ram:8,st:[[128,0],[256,200000]],cols:[K,B]},
+{id:'t8',s:'iphone11',n:'iphone8',p:179000,old:219000,scr:6.2,bat:4400,cam:50,ram:8,st:[[128,6],[256,20000]],cols:[K,B]},
 {id:'s2',s:'redmi',n:'redmi 2',p:690000,scr:6.4,bat:5000,cam:48,ram:6,st:[[64,0],[128,80000]],cols:[R,W,B]},
 {id:'s2m',s:'iphonex',n:'iphone13 Mini',p:590000,scr:5.8,bat:3900,cam:32,ram:4,st:[[64,0],[128,80000]],cols:[W,R]},
-{id:'s1',s:'samsungs23',n:'samsungs23 ultra,p:390000,scr:6.3,bat:4800,cam:13,ram:4,st:[[64,0]],cols:[B,K]},
+{id:'s1',s:'samsungs23',n:'samsungs23 ultra',p:390000,scr:6.3,bat:4800,cam:13,ram:4,st:[[64,0]],cols:[B,K]},
 {id:'h6',s:'iphone18',n:'iphone18 Pro',p:2190000,scr:6.7,bat:4900,cam:108,ram:12,st:[[256,0],[512,320000]],cols:[K,G]}];
-
 const $=i=>document.getElementById(i),F=n=>String(n).replace(/\B(?=(\d{3})+$)/g,' ')+' ₮',by=id=>P.find(p=>p.id===id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 /* Зураг: img/<id>-<өнгөний дугаар>.webp. Жинхэнэ зураг тавих бол тэр файлыг солино. */
-const pic=(p,c=0)=>`<img src="img/${p.id}-${c}.webp" width="560" height="540" loading="lazy" alt="${p.n}, ${p.cols[c][0]}, урд ба ар тал">`;
+const pic=(p,c=0)=>`<img src="img/${p.id}-${c}.webp" width="56" height="54" loading="lazy" alt="${p.n}, ${p.cols[c][0]}, урд ба ар тал">`;
 
 /* ===== ТӨЛӨВ ===== */
 const KEY='dohio-cart';let cart=[],cmp=[],chip='',cur=null,stage='',ord=null,poll,timer;const way=()=>document.querySelector('[name=pay]:checked').value;
