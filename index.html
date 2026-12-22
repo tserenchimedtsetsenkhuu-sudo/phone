@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="mn"><head><meta charset="utf-8">
-<title>Дохио утасны дэлгүүр</title>
+<title>Гар утасны дэлгүүр</title>
 <meta name="claude:search" content="Гар утасны онлайн дэлгүүр: a Mongolian-language phone shop website. Visitors search and filter phones, open details, choose colour and storage, compare up to three models, fill a cart and check out with QPay, bank card, transfer or pay on delivery (demo mode). Realistic 3D-rendered phones with steppe, desert and mountain wallpapers on a sky-blue ground. Also: mobile phone store, e-commerce, online shop.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Unbounded:wght@500;600&display=swap">
@@ -122,20 +122,19 @@ const APPS=['Хаан банк','Голомт банк','Худалдаа хөг
 const WAY={qpay:'QPay',card:'Банкны карт',bank:'Дансны шилжүүлэг',cod:'Хүлээж авахдаа төлнө'};
 /* ===== БАРАА: үнэ, нэр, үзүүлэлтээ эндээс солино =====
    st: [багтаамж GB, нэмэгдэх үнэ]   cols: [өнгөний нэр, код] */
-const K=['Хар','#1c242b'],W=['Цагаан','#e9ebe6'],B=['Хөх','#2f6f9f'],R=['Улаан','#a52a1e'],G=['Ногоон','#4a705a'],S=['Элсэн шар','#c9a56b'];
+const K=['Хар','#1c242b'],W=['Цагаан','#e9ebe6'],B=['Хөх','#2f6f9f'],R=['Улаан','#a52a1e'],G=['Ногоон','#4a705a'],S=['Samsung','#c9a56b'];
 const P=[
-{id:'t9p',s:'Тэнгэр',n:'Тэнгэр 9 Pro',p:3490000,scr:6.8,bat:5200,cam:200,ram:12,st:[[256,0],[512,350000]],cols:[B,K,W],tag:'Шинэ'},
-{id:'t9',s:'Тэнгэр',n:'Тэнгэр 9',p:2590000,scr:6.3,bat:4600,cam:64,ram:12,st:[[128,0],[256,200000]],cols:[W,B,K],tag:'Шинэ'},
-{id:'g5x',s:'Говь',n:'Говь 5 Max',p:1890000,scr:6.7,bat:7000,cam:64,ram:8,st:[[128,0],[256,180000]],cols:[S,K]},
-{id:'g5',s:'Говь',n:'Говь 5',p:1190000,old:1390000,scr:6.6,bat:6000,cam:50,ram:8,st:[[128,0],[256,150000]],cols:[S,R,K]},
-{id:'h7',s:'Хангай',n:'Хангай 7',p:1690000,scr:6.5,bat:5000,cam:108,ram:8,st:[[128,0],[256,170000]],cols:[G,W]},
-{id:'h7l',s:'Хангай',n:'Хангай 7 Lite',p:890000,scr:6.5,bat:5000,cam:50,ram:6,st:[[128,0]],cols:[G,K,W]},
-{id:'z3',s:'Зуд',n:'Зуд 3 Бат бөх',p:1490000,scr:6.1,bat:6500,cam:48,ram:8,st:[[128,0],[256,160000]],cols:[K,R]},
-{id:'t8',s:'Тэнгэр',n:'Тэнгэр 8',p:1790000,old:2190000,scr:6.2,bat:4400,cam:50,ram:8,st:[[128,0],[256,200000]],cols:[K,B]},
-{id:'s2',s:'Салхи',n:'Салхи 2',p:690000,scr:6.4,bat:5000,cam:48,ram:6,st:[[64,0],[128,80000]],cols:[R,W,B]},
-{id:'s2m',s:'Салхи',n:'Салхи 2 Mini',p:590000,scr:5.8,bat:3900,cam:32,ram:4,st:[[64,0],[128,80000]],cols:[W,R]},
-{id:'s1',s:'Салхи',n:'Салхи 1',p:390000,scr:6.3,bat:4800,cam:13,ram:4,st:[[64,0]],cols:[B,K]},
-{id:'h6',s:'Хангай',n:'Хангай 6 Pro',p:2190000,scr:6.7,bat:4900,cam:108,ram:12,st:[[256,0],[512,320000]],cols:[K,G]}];
+{id:'t9p',s:'samsuns s22',n:'iphone11Pro',p:3490000,scr:6.8,bat:5200,cam:200,ram:12,st:[[256,0],[512,350000]],cols:[B,K,W],tag:'Шинэ'},
+{id:'t9',s:'samsuns s22',n:'iphone11',p:2590000,scr:6.3,bat:4600,cam:64,ram:12,st:[[128,0],[256,200000]],cols:[W,B,K],tag:'Шинэ'},
+{id:'g5x',s:'samsung ultra',n:'iphone13proMax',p:1890000,scr:6.7,bat:7000,cam:64,ram:8,st:[[128,0],[256,180000]],cols:[S,K]},
+{id:'g5',s:'Lg nova',n:'LG5',p:1190000,old:1390000,scr:6.6,bat:6000,cam:50,ram:8,st:[[128,0],[256,150000]],cols:[S,R,K]},
+{id:'h7',s:'iphone16',n:'iphone17 ',p:1690000,scr:6.5,bat:500₀,cam:1₀₈,ram:8,st:[[128,₀],[256,17₀₀₀₀]],cols:[G,W]},
+{id:'z3',s:'samsungs21',n:'samsung s24',p:1490000,scr:6.1,bat:6500,cam:48,ram:8,st:[[128,0],[256,160000]],cols:[K,R]},
+{id:'t8',s:'iphone11',n:'iphone8',p:1790000,old:2190000,scr:6.2,bat:4400,cam:50,ram:8,st:[[128,0],[256,200000]],cols:[K,B]},
+{id:'s2',s:'redmi',n:'redmi 2',p:690000,scr:6.4,bat:5000,cam:48,ram:6,st:[[64,0],[128,80000]],cols:[R,W,B]},
+{id:'s2m',s:'iphonex',n:'iphone13 Mini',p:590000,scr:5.8,bat:3900,cam:32,ram:4,st:[[64,0],[128,80000]],cols:[W,R]},
+{id:'s1',s:'samsungs23',n:'samsungs23 ultra,p:390000,scr:6.3,bat:4800,cam:13,ram:4,st:[[64,0]],cols:[B,K]},
+{id:'h6',s:'iphone18',n:'iphone18 Pro',p:2190000,scr:6.7,bat:4900,cam:108,ram:12,st:[[256,0],[512,320000]],cols:[K,G]}];
 
 const $=i=>document.getElementById(i),F=n=>String(n).replace(/\B(?=(\d{3})+$)/g,' ')+' ₮',by=id=>P.find(p=>p.id===id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
