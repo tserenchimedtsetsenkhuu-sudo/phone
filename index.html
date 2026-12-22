@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="mn"><head><meta charset="utf-8">
+<title>Дохио утасны дэлгүүр</title>
+<meta name="claude:search" content="Гар утасны онлайн дэлгүүр: a Mongolian-language phone shop website. Visitors search and filter phones, open details, choose colour and storage, compare up to three models, fill a cart and check out with QPay, bank card, transfer or pay on delivery (demo mode). Realistic 3D-rendered phones with steppe, desert and mountain wallpapers on a sky-blue ground. Also: mobile phone store, e-commerce, online shop.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Unbounded:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1a24);--ink:light-dark(#0d2433,#eaf5f8);--mute:light-dark(#48606e,#a5bdc9);--sky:light-dark(#8fd6ee,#103247);--pale:light-dark(#dff3f9,#13293a);--line:light-dark(#c3dde6,#2a4557);--red:light-dark(#d2321a,#ff7a5c);--onred:light-dark(#fff,#26080a);--grass:light-dark(#5d9b45,#1f4a35)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,"Golos Text",sans-serif;font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:clamp(24px,3.4vw,38px)}h3{font-size:17px}p{margin:0}a{color:inherit}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+.btn{min-height:44px;padding:9px 20px;border:0;border-radius:10px;background:var(--red);color:var(--onred);font-weight:600;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px currentColor}
+input,select,textarea{width:100%;min-height:44px;padding:9px 12px;border:1px solid var(--mute);border-radius:10px;background:var(--bg)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}.note{color:var(--mute);font-size:14px}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px max(5vw,16px)}
+.top .in{display:flex;align-items:center;gap:22px}.logo{font:600 21px Unbounded,sans-serif;text-decoration:none;margin-right:auto;display:flex;gap:9px;align-items:center}
+.top nav a{text-decoration:none;padding:11px 8px;font-weight:500}.top nav a:hover{text-decoration:underline}
+#openCart b{margin-left:8px;font-variant-numeric:tabular-nums}@media(max-width:720px){.top nav{display:none}}
+</style>
+<header class="top"><div class="in"><a class="logo" href="#top"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><g fill="var(--red)"><rect x="2" y="18" width="5" height="8" rx="1.5"/><rect x="11" y="11" width="5" height="15" rx="1.5"/><rect x="20" y="3" width="5" height="23" rx="1.5"/></g></svg>Дохио</a>
+<nav aria-label="Үндсэн цэс"><a href="#shop">Утаснууд</a><a href="#delivery">Хүргэлт</a><a href="#faq">Асуулт</a><a href="#contact">Холбоо барих</a></nav>
+<button class="btn" id="openCart">Сагс<b id="count">0</b></button></div></header>
+
+<style>
+.hero{position:relative;background:linear-gradient(var(--sky),light-dark(#d9f1f8,#1d5064));overflow:hidden;min-height:clamp(470px,58vw,650px);display:flex;padding:clamp(34px,5vw,70px) max(5vw,16px)}
+.hero .in{width:100%;position:relative;margin:0 auto}.say{max-width:540px}.hero h1{font-size:clamp(32px,4.4vw,52px);line-height:1.08}.hero p{margin:18px 0 22px;font-size:17px;max-width:42ch}.say div{display:flex;flex-wrap:wrap;gap:10px}
+.stand{position:absolute;right:-1%;bottom:0;width:min(58%,720px)}.stand img{display:block;width:100%;height:auto}
+@media(max-width:760px){.hero{min-height:0;display:block;padding-bottom:0}.wrap{position:static!important}.stand{position:static;width:min(108%,520px);margin:14px auto 0 -4%}}
+@media(min-width:761px) and (max-width:1000px){.say{max-width:50%}}
+</style>
+<main id="top"><section class="hero">
+<div class="in"><div class="say"><h1>Шинэ утсаа эндээс сонго</h1><p>Дэлгэц, камер, батарейг нь харьцуулж үзээд гэртээ хүргүүлж аваарай.</p><div><a class="btn" href="#shop">Утас үзэх</a><a class="btn alt" href="#delivery">Хүргэлтийн нөхцөл</a></div></div></div>
+<div class="in wrap" style="position:absolute;inset:0 max(5vw,16px);width:auto;margin:0 auto;pointer-events:none"><div class="stand"><img src="img/hero.webp" width="1300" height="1000" alt="Гурван ухаалаг утас: улаан утасны ар тал, тал нутаг ба элсэн манханы дэлгэцтэй хоёр утас"></div></div></section>
+
+<style>
+.head{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:end;justify-content:space-between;margin-bottom:22px}
+.tools{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:12px;margin-bottom:14px}.tools label,.form label{font-size:14px;font-weight:500;display:grid;gap:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}.chips button{min-height:44px;padding:8px 16px;border:1px solid var(--mute);background:none;border-radius:10px}.chips [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:28px 20px}
+.card{display:flex;flex-direction:column;gap:7px}.pic{position:relative;border:0;padding:12px 6px 0;background:var(--pale);border-radius:12px;height:260px;overflow:hidden}.pic img{width:100%;height:100%;object-fit:contain;transition:transform .25s}.pic:hover img{transform:translateY(-6px)}
+.tag{position:absolute;left:12px;top:12px;background:var(--red);color:var(--onred);font-size:13px;font-weight:600;padding:3px 9px;border-radius:6px}
+.price{font-size:20px;font-weight:600;font-variant-numeric:tabular-nums}.price s{font-size:14px;font-weight:400;color:var(--mute);margin-left:8px}
+.act{display:flex;gap:10px;align-items:center;margin-top:auto}.act .btn{flex:1}.act label{display:flex;gap:7px;align-items:center;min-height:44px;font-size:14px}input[type=checkbox],input[type=radio]{width:20px;min-height:20px;height:20px;accent-color:var(--red);margin:0;flex:none}
+@media(max-width:760px){.tools{grid-template-columns:1fr 1fr}.tools label:first-child,.tools label:last-child{grid-column:1/-1}}
+</style>
+<section class="band" id="shop"><div class="in"><div class="head"><h2>Утаснууд</h2><p class="note">Загвар, үнэ, үзүүлэлт нь жишээ мэдээлэл.</p></div>
+<div class="tools"><label>Хайх<input id="q" type="search" placeholder="Жишээ нь: Говь"></label>
+<label>Цуврал<select id="series"><option value="">Бүгд</option></select></label>
+<label>Үнэ<select id="price"><option value="">Бүгд</option><option value="0-1000000">1 сая ₮ хүртэл</option><option value="1000000-2000000">1–2 сая ₮</option><option value="2000000-99999999">2 сая ₮-өөс дээш</option></select></label>
+<label>Эрэмбэ<select id="sort"><option value="">Онцлох</option><option value="up">Хямдаас үнэтэй</option><option value="down">Үнэтэйгээс хямд</option><option value="bat">Батарей ихтэй</option><option value="cam">Камер өндөртэй</option></select></label></div>
+<div class="chips" id="chips"></div><p class="note" id="found" aria-live="polite" style="margin-bottom:12px"></p><div class="grid" id="list"></div>
+<div id="none" hidden><h3>Тохирох утас олдсонгүй</h3><p style="margin:8px 0 14px">Хайлтын үг эсвэл үнийн хязгаараа өөрчлөөд үзээрэй.</p><button class="btn alt" id="clear">Шүүлтүүр арилгах</button></div></div></section>
+
+<style>
+.ship{background:var(--sky)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:30px;padding:0;list-style:none}.steps li{border-top:3px solid var(--ink);padding-top:14px}.steps b{display:block;font:600 clamp(24px,3vw,36px)/1.15 Unbounded,sans-serif;margin-bottom:8px}
+@media(max-width:700px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band ship" id="delivery"><div class="in"><h2>Захиалснаас хойш</h2><ol class="steps"><li><b>30 минут</b>Ажлын цагаар бид залгаж захиалга, хаягийг тань баталгаажуулна.</li><li><b>24 цаг</b>Улаанбаатар хотод хүргэнэ. Хүргэлт 5 000 ₮, 1 сая ₮-өөс дээш захиалгад үнэгүй.</li><li><b>2–5 хоног</b>Орон нутагт унаанд тавьж илгээнэ. Хүргэлт 10 000 ₮.</li></ol><p style="margin-top:26px;font-size:14px">Жишээ нөхцөл. Өөрийн дэлгүүрийн нөхцөлөөр солино уу.</p></div></section>
+
+<style>
+.faq{display:grid;grid-template-columns:1fr 2fr;gap:28px 48px}details{border-bottom:1px solid var(--line)}summary{padding:15px 0;font-weight:600;cursor:pointer;font-size:17px}details p{padding-bottom:18px;max-width:65ch}
+footer{background:light-dark(#0d2433,#07121a);color:#eaf5f8}footer .in{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px}footer h2{margin-bottom:10px}footer h3{margin-bottom:8px}@media(max-width:700px){.faq,footer .in{grid-template-columns:1fr}}
+</style>
+<section class="band" id="faq"><div class="in faq"><h2>Түгээмэл асуулт</h2><div>
+<details open><summary>Баталгаа хэдэн сар вэ?</summary><p>Бүх утас 12 сарын баталгаатай. Унагасан, ус орсон гэмтэл баталгаанд хамаарахгүй.</p></details>
+<details><summary>Буцааж эсвэл сольж болох уу?</summary><p>Лацыг нь задлаагүй бол 7 хоногийн дотор буцаах, солих боломжтой. Төлбөрийн баримтаа авчраарай.</p></details>
+<details><summary>Төлбөрөө яаж төлөх вэ?</summary><p>QPay, банкны карт, дансны шилжүүлгээр урьдчилж эсвэл хүлээж авахдаа картаар, бэлнээр төлнө.</p></details>
+<details><summary>Хуучин дугаараа ашиглаж болох уу?</summary><p>Болно. Утаснууд 2 SIM картын үүртэй, бүх үүрэн холбооны сүлжээнд ажиллана.</p></details></div></div></section></main>
+<footer class="band" id="contact"><div class="in"><div><h2>Дохио</h2><p>Гар утасны онлайн дэлгүүр</p></div><div><h3>Холбоо барих</h3><p>5550-0123<br>info@example.mn</p></div><div><h3>Ажлын цаг</h3><p>Даваа–Баасан 10:00–19:00<br>Бямба 11:00–17:00</p></div></div><p class="in" style="display:block;margin-top:30px;font-size:14px">Холбоо барих мэдээлэл, цагийн хуваарь нь жишээ.</p></footer>
+
+<style>
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);border-radius:14px;width:min(860px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto}dialog::backdrop{background:#06131cb0}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 20px;position:sticky;top:0;background:var(--bg);z-index:1}.dh h2{font-size:21px}.x{width:44px;height:44px;border:0;background:none;font-size:28px;line-height:1;flex:none}
+.db{padding:4px 20px 22px}#cart{margin:0 0 0 auto;max-width:100vw;height:100dvh;max-height:none;width:min(480px,100vw);border-radius:0}
+.det{display:grid;grid-template-columns:1fr 1fr;gap:26px}.det .pic{height:380px}.opts{display:flex;flex-wrap:wrap;gap:8px;margin:7px 0 16px}.opts label{display:flex;gap:8px;align-items:center;min-height:44px;padding:6px 12px;border:1px solid var(--mute);border-radius:10px;cursor:pointer}.opts i{width:18px;height:18px;border-radius:50%;border:1px solid var(--mute)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:0 0 18px}dt{color:var(--mute)}dd{margin:0;font-weight:500}
+.row{display:grid;grid-template-columns:74px 1fr auto;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center}.row>img{width:74px;height:74px;object-fit:contain;background:var(--pale);border-radius:8px}.qty{display:flex;align-items:center;gap:4px}.qty button{width:44px;height:44px;border:1px solid var(--line);background:none;border-radius:8px}.qty b{min-width:26px;text-align:center}
+.sum{display:flex;justify-content:space-between;padding:5px 0}.sum.t{font-size:21px;font-weight:600}.form{display:grid;gap:14px}.form fieldset{border:0;padding:0;margin:0}.form legend{font-size:14px;font-weight:500;padding:0}.form .opts{margin-bottom:0}.err{color:var(--red);font-size:14px;font-weight:500}
+.cmp{display:grid;gap:18px}.cmp section{display:grid;gap:6px}.br{display:grid;grid-template-columns:minmax(90px,130px) 1fr 110px;gap:10px;align-items:center}.br i{height:16px;background:var(--sky);display:block;border-radius:0 4px 4px 0}.br.w i{background:var(--red)}.br span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+#cart{overscroll-behavior:contain}#order .ways,.apps{display:grid;gap:8px;margin-top:6px}.ways label{display:grid;grid-template-columns:20px 40px 1fr;gap:12px;align-items:center;min-height:64px;padding:8px 12px;border:1px solid var(--mute);border-radius:10px;cursor:pointer}.ways label:has(:checked){border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}.ways svg{width:40px;height:32px;fill:none;stroke:currentColor;stroke-width:2}.ways b,.ways small{display:block}.ways small{font-size:14px;font-weight:400;color:var(--mute);line-height:1.35}
+.go{position:sticky;bottom:0;background:var(--bg);padding:10px 0 max(10px,env(safe-area-inset-bottom,0px))}.go .btn,#pay .btn{width:100%;min-height:52px;font-size:17px}
+#pay{display:grid;gap:16px}#pay h3{font-size:18px}.due{background:var(--pale);border-radius:12px;padding:14px 16px}.due b{display:block;font-size:30px;line-height:1.2;font-variant-numeric:tabular-nums}.demo{border:1px dashed var(--mute);border-radius:10px;padding:10px 12px;font-size:14px}
+.apps{grid-template-columns:repeat(2,minmax(0,1fr))}.apps a,.apps button{min-height:52px;padding:8px 12px;border:1px solid var(--mute);border-radius:10px;background:none;text-decoration:none;font-weight:500;display:flex;align-items:center;text-align:left}
+.qr{background:#fff;padding:14px;border-radius:12px;width:min(100%,250px);margin:8px auto;border:1px solid var(--line)}.qr svg,.qr img{display:block;width:100%;height:auto}#pay dl{align-items:center;margin:0}#pay dd{display:flex;justify-content:space-between;align-items:center;gap:8px;overflow-wrap:anywhere}#pay dd button{min-height:44px;padding:4px 12px;border:1px solid var(--mute);background:none;border-radius:8px;flex:none}
+#tray{position:fixed;inset:auto 0 0;z-index:4;background:var(--ink);color:var(--bg);padding:10px max(5vw,16px);display:flex;gap:12px;align-items:center;justify-content:flex-end;flex-wrap:wrap}#tray span{margin-right:auto}#tray .alt{color:inherit}
+#toast{position:fixed;left:50%;top:80px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:10px;z-index:9;width:max-content;max-width:90vw}
+@media(max-width:640px){.det{grid-template-columns:1fr;gap:14px}.det .pic{height:240px}.br{grid-template-columns:84px 1fr 92px;font-size:14px}}
+</style>
+<div id="tray" hidden><span id="trayText"></span><button class="btn alt" id="cmpClear">Арилгах</button><button class="btn" id="cmpOpen">Харьцуулах</button></div>
+<div id="toast" role="status" hidden></div>
+<dialog id="detail" aria-labelledby="dName"><div class="dh"><h2 id="dName"></h2><button class="x" data-close aria-label="Хаах">×</button></div><div class="db" id="dBody"></div></dialog>
+<dialog id="compare" aria-labelledby="cName"><div class="dh"><h2 id="cName">Харьцуулалт</h2><button class="x" data-close aria-label="Хаах">×</button></div><div class="db cmp" id="cBody"></div></dialog>
+<dialog id="cart" aria-labelledby="kName"><div class="dh"><h2 id="kName">Таны сагс</h2><button class="x" data-close aria-label="Хаах">×</button></div><div class="db"><div id="items"></div>
+<form class="form" id="order" novalidate hidden>
+<label>Нэр<input id="fName" autocomplete="name"></label><label>Утасны дугаар<input id="fTel" type="tel" inputmode="numeric" autocomplete="tel" placeholder="8 оронтой"></label>
+<label>Хүргэх газар<select id="fArea"><option value="ub">Улаанбаатар</option><option value="far">Орон нутаг</option></select></label>
+<label>Хаяг<textarea id="fAddr" rows="2" autocomplete="street-address" placeholder="Дүүрэг/аймаг, хороо/сум, байр, тоот"></textarea></label>
+<fieldset><legend>Төлбөрийн хэлбэр</legend><div class="ways"><label><input type="radio" name="pay" id="pQr" value="qpay" checked><svg viewBox="0 0 40 32" aria-hidden="true"><rect x="7" y="3" width="10" height="10"/><rect x="23" y="3" width="10" height="10"/><rect x="7" y="19" width="10" height="10"/><path d="M23 19h4v4M33 19v4M23 29h4M33 27v2"/></svg><span><b>QPay</b><small>Банкныхаа аппаар шууд төлнө</small></span></label><label><input type="radio" name="pay" id="pCard" value="card"><svg viewBox="0 0 40 32" aria-hidden="true"><rect x="4" y="4" width="32" height="24" rx="3"/><path d="M4 11h32M9 21h8"/></svg><span><b>Банкны карт</b><small>Банкны хамгаалалттай хуудсаар төлнө</small></span></label><label><input type="radio" name="pay" id="pBank" value="bank"><svg viewBox="0 0 40 32" aria-hidden="true"><path d="M5 12L20 4l15 8zM9 12v13M16 12v13M24 12v13M31 12v13M5 28h30"/></svg><span><b>Дансаар шилжүүлэх</b><small>Данс, гүйлгээний утгыг хуулж авна</small></span></label><label><input type="radio" name="pay" id="pCod" value="cod"><svg viewBox="0 0 40 32" aria-hidden="true"><path d="M3 7h20v17H3zM23 13h8l6 6v5H23z"/><circle cx="11" cy="26" r="3"/><circle cx="30" cy="26" r="3"/></svg><span><b>Хүлээж авахдаа төлөх</b><small>Хүргэгчид картаар эсвэл бэлнээр</small></span></label></div></fieldset>
+<div id="totals"></div><p class="err" id="err" role="alert"></p><div class="go"><button class="btn" id="next">Төлбөр төлөх</button></div></form>
+<div id="pay" hidden></div>
+<div id="done" hidden></div></div></dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<script>{
+/* ===== ТӨЛБӨРИЙН ТОХИРГОО =====
+   api хоосон үед туршилтын горим: мөнгө авахгүй. Серверээ бэлдээд хаягийг нь бичнэ, жишээ нь '/api'.
+   POST {api}/orders            илгээнэ: {name,tel,area,addr,method,items:[{id,c,g,n}]}
+                                хүлээж авна: {no,total,qr_image,urls:[{name,link}],card_url}
+   GET  {api}/orders/{no}       хүлээж авна: {paid:true|false}
+   Үнийг ЗААВАЛ сервер дээр дахин бодно. QPay нууц түлхүүр, картын дугаарыг энэ файлд хэзээ ч бичихгүй. */
+const PAY={api:'',bank:'Жишээ банк',acc:'0000 0000 00',owner:'Дохио ХХК'};
+const APPS=['Хаан банк','Голомт банк','Худалдаа хөгжлийн банк','Төрийн банк','Хас банк','М банк'];
+const WAY={qpay:'QPay',card:'Банкны карт',bank:'Дансны шилжүүлэг',cod:'Хүлээж авахдаа төлнө'};
+/* ===== БАРАА: үнэ, нэр, үзүүлэлтээ эндээс солино =====
+   st: [багтаамж GB, нэмэгдэх үнэ]   cols: [өнгөний нэр, код] */
+const K=['Хар','#1c242b'],W=['Цагаан','#e9ebe6'],B=['Хөх','#2f6f9f'],R=['Улаан','#a52a1e'],G=['Ногоон','#4a705a'],S=['Элсэн шар','#c9a56b'];
+const P=[
+{id:'t9p',s:'Тэнгэр',n:'Тэнгэр 9 Pro',p:3490000,scr:6.8,bat:5200,cam:200,ram:12,st:[[256,0],[512,350000]],cols:[B,K,W],tag:'Шинэ'},
+{id:'t9',s:'Тэнгэр',n:'Тэнгэр 9',p:2590000,scr:6.3,bat:4600,cam:64,ram:12,st:[[128,0],[256,200000]],cols:[W,B,K],tag:'Шинэ'},
+{id:'g5x',s:'Говь',n:'Говь 5 Max',p:1890000,scr:6.7,bat:7000,cam:64,ram:8,st:[[128,0],[256,180000]],cols:[S,K]},
+{id:'g5',s:'Говь',n:'Говь 5',p:1190000,old:1390000,scr:6.6,bat:6000,cam:50,ram:8,st:[[128,0],[256,150000]],cols:[S,R,K]},
+{id:'h7',s:'Хангай',n:'Хангай 7',p:1690000,scr:6.5,bat:5000,cam:108,ram:8,st:[[128,0],[256,170000]],cols:[G,W]},
+{id:'h7l',s:'Хангай',n:'Хангай 7 Lite',p:890000,scr:6.5,bat:5000,cam:50,ram:6,st:[[128,0]],cols:[G,K,W]},
+{id:'z3',s:'Зуд',n:'Зуд 3 Бат бөх',p:1490000,scr:6.1,bat:6500,cam:48,ram:8,st:[[128,0],[256,160000]],cols:[K,R]},
+{id:'t8',s:'Тэнгэр',n:'Тэнгэр 8',p:1790000,old:2190000,scr:6.2,bat:4400,cam:50,ram:8,st:[[128,0],[256,200000]],cols:[K,B]},
+{id:'s2',s:'Салхи',n:'Салхи 2',p:690000,scr:6.4,bat:5000,cam:48,ram:6,st:[[64,0],[128,80000]],cols:[R,W,B]},
+{id:'s2m',s:'Салхи',n:'Салхи 2 Mini',p:590000,scr:5.8,bat:3900,cam:32,ram:4,st:[[64,0],[128,80000]],cols:[W,R]},
+{id:'s1',s:'Салхи',n:'Салхи 1',p:390000,scr:6.3,bat:4800,cam:13,ram:4,st:[[64,0]],cols:[B,K]},
+{id:'h6',s:'Хангай',n:'Хангай 6 Pro',p:2190000,scr:6.7,bat:4900,cam:108,ram:12,st:[[256,0],[512,320000]],cols:[K,G]}];
+
+const $=i=>document.getElementById(i),F=n=>String(n).replace(/\B(?=(\d{3})+$)/g,' ')+' ₮',by=id=>P.find(p=>p.id===id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+/* Зураг: img/<id>-<өнгөний дугаар>.webp. Жинхэнэ зураг тавих бол тэр файлыг солино. */
+const pic=(p,c=0)=>`<img src="img/${p.id}-${c}.webp" width="560" height="540" loading="lazy" alt="${p.n}, ${p.cols[c][0]}, урд ба ар тал">`;
+
+/* ===== ТӨЛӨВ ===== */
+const KEY='dohio-cart';let cart=[],cmp=[],chip='',cur=null,stage='',ord=null,poll,timer;const way=()=>document.querySelector('[name=pay]:checked').value;
+const CH=[['cam','Сайн камер (100 MP+)',p=>p.cam>=100],['bat','Удаан цэнэг (6 000 mAh+)',p=>p.bat>=6000],['small','Жижиг, авсаархан',p=>p.scr<6.3],['sale','Хямдарсан',p=>p.old]];
+const fields=['q','series','price','sort','fName','fTel','fArea','fAddr'];
+$('series').insertAdjacentHTML('beforeend',[...new Set(P.map(p=>p.s))].map(s=>`<option>${s}</option>`).join(''));
+const say=t=>{$('toast').textContent=t;$('toast').hidden=false;clearTimeout(timer);timer=setTimeout(()=>$('toast').hidden=true,2200)};
+const snap=()=>{try{localStorage.setItem(KEY,JSON.stringify(cart))}catch(e){}window.claude?.hot?.snapshot(()=>({cart,cmp,chip,pay:way(),f:fields.map(i=>$(i).value)}))};
+
+function list(){
+ const q=$('q').value.trim().toLowerCase(),s=$('series').value,[a,b]=$('price').value.split('-').map(Number),o=$('sort').value,c=CH.find(x=>x[0]===chip);
+ const r=P.filter(p=>(!q||p.n.toLowerCase().includes(q))&&(!s||p.s===s)&&(!b||p.p>=a&&p.p<b)&&(!c||c[2](p)));
+ if(o)r.sort((x,y)=>o==='up'?x.p-y.p:o==='down'?y.p-x.p:y[o]-x[o]);
+ $('chips').innerHTML=CH.map(x=>`<button data-chip="${x[0]}" aria-pressed="${x[0]===chip}">${x[1]}</button>`).join('');
+ $('found').textContent=r.length+' утас';$('none').hidden=r.length>0;
+ $('list').innerHTML=r.map(p=>`<article class="card"><button class="pic" data-open="${p.id}" aria-label="${p.n} дэлгэрэнгүй">${pic(p)}${p.old?`<span class="tag">−${Math.round((1-p.p/p.old)*100)}%</span>`:p.tag?`<span class="tag">${p.tag}</span>`:''}</button><h3>${p.n}</h3><p class="note">${p.scr}″ · ${p.cam} MP · ${F(p.bat).slice(0,-2)} mAh</p><p class="price">${F(p.p)}${p.old?`<s>${F(p.old)}</s>`:''}</p><div class="act"><button class="btn" data-open="${p.id}">Сонгох</button><label><input type="checkbox" data-cmp="${p.id}" ${cmp.includes(p.id)?'checked':''}>Харьцуулах</label></div></article>`).join('');
+}
+function tray(){$('tray').hidden=!cmp.length;$('trayText').textContent=cmp.map(i=>by(i).n).join(', ');$('cmpOpen').disabled=cmp.length<2;$('cmpOpen').textContent=cmp.length<2?'Дахин нэгийг сонгоно уу':'Харьцуулах';document.body.style.paddingBottom=cmp.length?'90px':''}
+function detail(){
+ const {p,c,g}=cur;$('dName').textContent=p.n;
+ $('dBody').innerHTML=`<div class="det"><div class="pic">${pic(p,c)}</div><div><p class="price" style="font-size:26px;margin-bottom:14px">${F(p.p+p.st[g][1])}</p><b>Өнгө</b><div class="opts">${p.cols.map((x,i)=>`<label><input type="radio" name="col" value="${i}" ${i===c?'checked':''}><i style="background:${x[1]}"></i>${x[0]}</label>`).join('')}</div><b>Багтаамж</b><div class="opts">${p.st.map((x,i)=>`<label><input type="radio" name="gb" value="${i}" ${i===g?'checked':''}>${x[0]} GB</label>`).join('')}</div><dl><dt>Дэлгэц</dt><dd>${p.scr}″</dd><dt>Үндсэн камер</dt><dd>${p.cam} MP</dd><dt>Батарей</dt><dd>${F(p.bat).slice(0,-2)} mAh</dd><dt>RAM</dt><dd>${p.ram} GB</dd><dt>Баталгаа</dt><dd>12 сар</dd></dl><button class="btn" id="add" style="width:100%">Сагсанд нэмэх</button></div></div>`}
+function compare(){
+ const r=cmp.map(by),M=[['Үнэ','p',F,1],['Батарей','bat',v=>F(v).slice(0,-2)+' mAh'],['Үндсэн камер','cam',v=>v+' MP'],['Дэлгэц','scr',v=>v+'″'],['RAM','ram',v=>v+' GB']];
+ $('cBody').innerHTML='<p class="note">Улаан: үнийн хувьд хамгийн хямд, бусад үзүүлэлтээр хамгийн өндөр.</p>'+M.map(([t,k,f,low])=>{const v=r.map(p=>p[k]),mx=Math.max(...v),best=low?Math.min(...v):mx;return`<section><h3>${t}</h3>${r.map(p=>`<div class="br ${p[k]===best?'w':''}"><span>${p.n}</span><i style="width:${p[k]/mx*100}%"></i><span>${f(p[k])}</span></div>`).join('')}</section>`}).join('')}
+const unit=x=>{const p=by(x.id);return p.p+p.st[x.g][1]},sub=()=>cart.reduce((a,x)=>a+unit(x)*x.n,0),fee=()=>$('fArea').value==='far'?10000:sub()>=1000000?0:5000;
+function bag(){
+ $('count').textContent=cart.reduce((a,x)=>a+x.n,0);$('done').hidden=stage!=='done';$('pay').hidden=stage!=='pay';$('items').hidden=!!stage;$('order').hidden=!!stage||!cart.length;$('kName').textContent=stage==='pay'?'Төлбөр':stage?'Захиалга бэлэн':'Таны сагс';
+ $('items').innerHTML=cart.length?cart.map((x,i)=>{const p=by(x.id);return`<div class="row">${pic(p,x.c)}<div><b>${p.n}</b><p class="note">${p.cols[x.c][0]}, ${p.st[x.g][0]} GB</p><p>${F(unit(x)*x.n)}</p></div><div class="qty"><button data-q="${i},-1" aria-label="${p.n} хасах">−</button><b>${x.n}</b><button data-q="${i},1" aria-label="${p.n} нэмэх">+</button></div></div>`}).join('')+'<br>':'<p style="margin:12px 0 18px">Сагс хоосон байна. Утсаа сонгоод энд нэмээрэй.</p><button class="btn" data-close>Утас үзэх</button>';
+ const f=fee();$('next').textContent=way()==='cod'?'Захиалах':F(sub()+f)+' төлөх';$('totals').innerHTML=`<div class="sum"><span>Бараа</span><span>${F(sub())}</span></div><div class="sum"><span>Хүргэлт</span><span>${f?F(f):'Үнэгүй'}</span></div><div class="sum t"><span>Нийт</span><span>${F(sub()+f)}</span></div>`}
+
+/* ===== ҮЙЛДЛҮҮД ===== */
+document.addEventListener('click',e=>{
+ const t=e.target.closest('button,a');if(e.target.tagName==='DIALOG')return e.target.close();if(!t)return;const d=t.dataset;
+ if('close'in d)t.closest('dialog').close();
+ else if(d.open){cur={p:by(d.open),c:0,g:0};detail();$('detail').showModal()}
+ else if(d.chip){chip=chip===d.chip?'':d.chip;list();document.querySelector(`[data-chip="${d.chip}"]`).focus();snap()}
+ else if(d.q){const[i,n]=d.q.split(',').map(Number);cart[i].n+=n;if(cart[i].n<1)cart.splice(i,1);bag();snap();($('items').querySelector(`[data-q="${d.q}"]`)||$('cart').querySelector('.x')).focus()}
+ else if(t.id==='add'){const x=cart.find(x=>x.id===cur.p.id&&x.c===cur.c&&x.g===cur.g);x?x.n++:cart.push({id:cur.p.id,c:cur.c,g:cur.g,n:1});leave();$('detail').close();bag();snap();say(cur.p.n+' сагсанд нэмэгдлээ')}
+ else if(t.id==='openCart'){leave();bag();$('cart').showModal()}
+ else if(t.id==='cmpOpen'){compare();$('compare').showModal()}
+ else if(t.id==='cmpClear'){cmp=[];tray();list();snap()}
+ else if(t.id==='clear'){['q','series','price','sort'].forEach(i=>$(i).value='');chip='';list();snap()}
+ else if(t.id==='back'){leave();bag();$('next').focus()}
+ else if(t.id==='paid')finish()
+ else if('app' in d){$('appMsg').textContent=d.app+': жинхэнэ холболттой үед апп нь энэ дүнтэй нээгдэнэ.'}
+ else if('copy' in d)navigator.clipboard.writeText(d.copy).then(()=>t.textContent='Хуулсан',()=>t.textContent='Болсонгүй')
+ else if(t.id==='copy')navigator.clipboard.writeText($('receipt').innerText).then(()=>t.textContent='Хуулагдлаа',()=>t.textContent='Хуулж чадсангүй')});
+document.addEventListener('change',e=>{const t=e.target;
+ if(t.dataset.cmp){const i=t.dataset.cmp;if(!t.checked)cmp=cmp.filter(x=>x!==i);else if(cmp.length>2){t.checked=false;say('Нэг дор 3 хүртэл утас харьцуулна')}else cmp.push(i);tray()}
+ if(t.name==='col'||t.name==='gb'){cur[t.name==='col'?'c':'g']=+t.value;detail();document.querySelector(`#dBody [name=${t.name}]:checked`).focus()}
+ if(t.id==='fArea'||t.name==='pay')bag();snap()});
+['q','series','price','sort'].forEach(i=>$(i).addEventListener('input',list));document.addEventListener('input',snap);
+$('order').addEventListener('submit',e=>{e.preventDefault();
+ const tel=$('fTel').value.replace(/\D/g,''),bad=!$('fName').value.trim()?['fName','Нэрээ оруулна уу.']:tel.length!==8?['fTel','Утасны дугаар 8 оронтой байх ёстой.']:!$('fAddr').value.trim()?['fAddr','Хүргэх хаягаа оруулна уу.']:null;
+ $('err').textContent=bad?bad[1]:'';if(bad)return $(bad[0]).focus();
+ checkout(tel)});
+function leave(){stage='';clearInterval(poll)}
+async function checkout(tel){
+ const m=way();ord={no:'D'+String(Date.now()).slice(-6),total:sub()+fee(),m,tel};
+ if(PAY.api){$('next').disabled=true;try{
+  const r=await fetch(PAY.api+'/orders',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:$('fName').value.trim(),tel,area:$('fArea').value,addr:$('fAddr').value.trim(),method:m,items:cart})});
+  if(!r.ok)throw 0;Object.assign(ord,await r.json())}
+  catch(e){$('err').textContent='Захиалга илгээгдсэнгүй. Сүлжээгээ шалгаад дахин оролдоно уу.';return}finally{$('next').disabled=false}}
+ if(m==='cod')return finish();
+ stage='pay';payView();bag();$('cart').scrollTop=0;
+ if(PAY.api)poll=setInterval(async()=>{try{const r=await(await fetch(PAY.api+'/orders/'+encodeURIComponent(ord.no))).json();if(r.paid&&stage==='pay')finish()}catch(e){}},4000)}
+const safe=u=>/^\s*(javascript|data|vbscript):/i.test(u)?'#':esc(u);
+function payView(){
+ const live=!!PAY.api,phone=matchMedia('(pointer:coarse),(max-width:640px)').matches,cp=(l,v,c=v)=>`<dt>${l}</dt><dd>${esc(v)}<button data-copy="${esc(c)}" aria-label="${l} хуулах">Хуулах</button></dd>`;
+ let q='';if(ord.m==='qpay'){
+  let img='';if(ord.qr_image)img=`<img src="data:image/png;base64,${esc(ord.qr_image)}" alt="QPay QR код">`;else if(self.qrcode){const z=qrcode(0,'M');z.addData('DEMO '+ord.no+' - no payment');z.make();img=z.createSvgTag({cellSize:4,margin:0,scalable:true})}
+  const apps=`<div><h3>Банкны аппаар төлөх</h3><div class="apps">${live?(ord.urls||[]).map(u=>`<a href="${safe(u.link)}">${esc(u.name)}</a>`).join(''):APPS.map(n=>`<button data-app="${n}">${n}</button>`).join('')}</div><p class="note" id="appMsg" role="status" style="margin-top:8px">Аппаа сонгоход төлөх дүн бэлэн гарч ирнэ.</p></div>`;
+  const qr=`<details ${phone?'':'open'}><summary>Өөр утсаар QR уншуулах</summary><div class="qr">${img||'QR код ачаалсангүй'}</div></details>`;q=phone?apps+qr:qr+apps}
+ else if(ord.m==='card')q=`<div><h3>Картаар төлөх</h3><p style="margin:6px 0 14px">Картын дугаараа банкны хамгаалалттай хуудсанд оруулна. Манай дэлгүүр картын мэдээллийг харахгүй, хадгалахгүй.</p>${live?`<a class="btn" href="${safe(ord.card_url||'#')}">Банкны хуудас руу очих</a>`:'<button class="btn" data-app="Карт">Банкны хуудас руу очих</button><p class="note" id="appMsg" role="status" style="margin-top:8px"></p>'}</div>`;
+ else q=`<div><h3>Дансаар шилжүүлэх</h3><dl style="margin-top:8px"><dt>Банк</dt><dd>${PAY.bank}</dd><dt>Хүлээн авагч</dt><dd>${PAY.owner}</dd>${cp('Данс',PAY.acc,PAY.acc.replace(/ /g,''))}${cp('Дүн',F(ord.total),ord.total)}${cp('Утга',ord.no+' '+ord.tel)}</dl></div>`;
+ $('pay').innerHTML=`<div class="due">Төлөх дүн<b>${F(ord.total)}</b>Захиалга ${esc(ord.no)}</div>${q}${live?`<p role="status">${ord.m==='bank'?'Шилжүүлэг орж ирмэгц':'Төлбөр төлөгдмөгц'} энэ хуудас өөрөө шинэчлэгдэнэ.</p>`:'<p class="demo">Туршилтын горим. Төлбөрийн систем холбогдоогүй тул мөнгө шилжүүлж болохгүй.</p><button class="btn" id="paid">Төлсөн гэж туршиж үзэх</button>'}<button class="btn alt" id="back">Төлбөрийн хэлбэр солих</button>`}
+function finish(){
+ clearInterval(poll);const live=!!PAY.api;
+ $('done').innerHTML=`<p style="margin-bottom:14px">${live?'Захиалгыг хүлээн авлаа. Бид тантай утсаар холбогдоно.':'Энэ бол туршилт: захиалга хаашаа ч илгээгдээгүй, төлбөр аваагүй.'}</p><div id="receipt"><h3>Захиалга ${esc(ord.no)}</h3><p>${esc($('fName').value.trim())}, ${ord.tel}</p><p>${esc($('fAddr').value.trim())}</p><br>${cart.map(x=>{const p=by(x.id);return`<div class="sum"><span>${p.n}, ${p.cols[x.c][0]}, ${p.st[x.g][0]} GB × ${x.n}</span><span>${F(unit(x)*x.n)}</span></div>`}).join('')}<div class="sum"><span>Хүргэлт</span><span>${fee()?F(fee()):'Үнэгүй'}</span></div><div class="sum t"><span>Нийт</span><span>${F(ord.total)}</span></div><p>Төлбөр: ${WAY[ord.m]}${live?ord.m==='cod'?'':', төлөгдсөн':' (туршилт)'}</p></div><br><button class="btn alt" id="copy">Захиалгыг хуулах</button>`;
+ cart=[];stage='done';$('order').reset();bag();snap();$('cart').scrollTop=0}
+addEventListener('claude:export',e=>e.detail.setRows('#list',P.map(p=>({Утас:p.n,Үнэ:F(p.p),Дэлгэц:p.scr+'″',Камер:p.cam+' MP',Батарей:p.bat+' mAh',RAM:p.ram+' GB'}))));
+
+const start=(d={})=>{d=d||{};let c=d.cart;if(!c)try{c=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+ cart=(Array.isArray(c)?c:[]).filter(x=>by(x.id)?.cols[x.c]&&by(x.id).st[x.g]&&x.n>0);cmp=(d.cmp||[]).filter(by);chip=d.chip||'';d.f?.forEach((v,i)=>$(fields[i]).value=v);
+ document.querySelectorAll('[name=pay]').forEach(r=>{if(r.value===d.pay)r.checked=true});list();tray();bag()};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}</script></body></html>
